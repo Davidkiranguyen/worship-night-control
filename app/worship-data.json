@@ -10,26 +10,27 @@
     "sections": [
       { "id": "intro", "label": "Intro", "slides": [{ "kind": "title", "lines": [] }] },
       { "id": "verse-1", "label": "Verse I", "slides": [
-        { "kind": "lyrics", "lines": ["Holy, holy, holy!", "Lord, God Almighty!", "Early in the morning", "Our song shall rise to Thee."] },
-        { "kind": "lyrics", "lines": ["Holy, holy, holy!", "Merciful and mighty!", "God in three Persons,", "Blessed Trinity!"] }
+        { "kind": "lyrics", "lines": ["Holy, holy, holy! Lord God Almighty!", "Early in the morning our song shall rise to Thee"] },
+        { "kind": "lyrics", "lines": ["Holy, holy, holy! Merciful and mighty!", "God in three Persons, blessed Trinity!"] }
       ] },
       { "id": "verse-2", "label": "Verse II", "slides": [
-        { "kind": "lyrics", "lines": ["Holy, holy, holy!", "Though the darkness hide Thee,", "Though the eye of sinful man", "Thy glory may not see."] },
-        { "kind": "lyrics", "lines": ["Only Thou art holy;", "There is none beside Thee.", "Perfect in power,", "in love and purity."] }
+        { "kind": "lyrics", "lines": ["Holy, holy, holy! Though the darkness hide Thee", "Though the eye of sinful man, Thy glory may not see"] },
+        { "kind": "lyrics", "lines": ["Only Thou art holy, there is none beside Thee", "Perfect in pow’r, in love, and purity"] }
       ] },
       { "id": "verse-3", "label": "Verse III", "slides": [
-        { "kind": "lyrics", "lines": ["Holy, holy, holy!", "Lord, God Almighty", "All Thy works shall praise Thy name", "In earth and sky and sea."] },
-        { "kind": "lyrics", "lines": ["Holy, holy, holy!", "Merciful and mighty!", "God in three Persons,", "Blessed Trinity!"] }
+        { "kind": "lyrics", "lines": ["Holy, holy, holy! Lord God Almighty!", "All Thy works shall praise Thy name, in earth and sky and sea"] },
+        { "kind": "lyrics", "lines": ["Holy, holy, holy! Merciful and mighty!", "God in three Persons, blessed Trinity!", "Blessed Trinity!"] }
       ] },
       { "id": "instrumental", "label": "Instrumental", "slides": [{ "kind": "blank", "lines": [] }] },
       { "id": "bridge-1", "label": "Bridge 1", "slides": [
-        { "kind": "lyrics", "lines": ["Woe to me, was lost and unclean", "My eyes have seen", "the only holy King"] },
-        { "kind": "lyrics", "lines": ["You reached for me", "and paid the greatest price", "My sin atoned,", "now I am justified"] }
+        { "kind": "lyrics", "lines": ["Woe to me was lost and unclean", "My eyes have seen the only holy King"] },
+        { "kind": "lyrics", "lines": ["You reached for me and paid the greatest price", "My sin atoned now I am justified"] }
       ] },
       { "id": "bridge-2", "label": "Bridge 2", "slides": [
-        { "kind": "lyrics", "lines": ["From Your throne,", "Your voice it calls aloud", "Who will go,", "whom shall I send out?"] },
-        { "kind": "lyrics", "lines": ["Lord, here I am,", "use me as You will", "For all my days,", "this anthem I will raise"] }
+        { "kind": "lyrics", "lines": ["From Your throne Your voice it calls aloud", "“Who will go? Whom shall I send now?”"] },
+        { "kind": "lyrics", "lines": ["Lord, here I am use me as You will", "For all my days this anthem I will raise"] }
       ] },
+      { "id": "tag", "label": "Tag", "slides": [{ "kind": "lyrics", "lines": ["Holy, holy, holy"] }] },
       { "id": "end", "label": "End", "slides": [{ "kind": "blank", "lines": [] }] }
     ],
     "flow": [
@@ -40,6 +41,7 @@
       { "sectionId": "instrumental", "label": "Instrumental" },
       { "sectionId": "bridge-1", "label": "Bridge 1" },
       { "sectionId": "bridge-2", "label": "Bridge 2" },
+      { "sectionId": "tag", "label": "Tag" },
       { "sectionId": "end", "label": "End" }
     ]
   },

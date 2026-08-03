@@ -44,7 +44,11 @@ test("keeps all five songs, exact flows, and projection-safe line counts", async
   );
 
   const sequences = songs.map(buildSequence);
-  assert.equal(sequences.reduce((sum, sequence) => sum + sequence.length, 0), 94);
+  assert.equal(sequences.reduce((sum, sequence) => sum + sequence.length, 0), 95);
+  const holy = songs[0];
+  const holyTag = holy.sections.find((section) => section.id === "tag");
+  assert.deepEqual(holyTag?.slides[0]?.lines, ["Holy, holy, holy"]);
+  assert.equal(holy.flow.at(-2)?.sectionId, "tag");
   for (const sequence of sequences) {
     for (const slide of sequence) {
       assert.ok(slide.lines.length <= 4, "A slide has more than four primary lyric lines");
@@ -53,10 +57,10 @@ test("keeps all five songs, exact flows, and projection-safe line counts", async
   }
 });
 
-test("exports a 94-page Canva-ready presentation artifact", async () => {
+test("exports a 95-page Canva-ready presentation artifact", async () => {
   const html = await readFile(new URL("../exports/worship-night-canva.html", import.meta.url), "utf8");
   const pageCount = (html.match(/data-document-role="page"/g) ?? []).length;
-  assert.equal(pageCount, 94);
+  assert.equal(pageCount, 95);
   assert.match(html, /data-speaker-notes=/);
   assert.match(html, /WORSHIP NIGHT/);
 });
