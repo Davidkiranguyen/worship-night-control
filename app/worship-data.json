@@ -1,0 +1,219 @@
+[
+  {
+    "id": "holy-holy-holy",
+    "number": "01",
+    "title": "Holy, Holy, Holy",
+    "subtitle": "AWAKE84",
+    "journey": "Chiêm ngắm sự thánh khiết của Đức Chúa Trời.",
+    "theme": "sapphire",
+    "flowSource": "inferred",
+    "sections": [
+      { "id": "intro", "label": "Intro", "slides": [{ "kind": "title", "lines": [] }] },
+      { "id": "verse-1", "label": "Verse I", "slides": [
+        { "kind": "lyrics", "lines": ["Holy, holy, holy!", "Lord, God Almighty!", "Early in the morning", "Our song shall rise to Thee."] },
+        { "kind": "lyrics", "lines": ["Holy, holy, holy!", "Merciful and mighty!", "God in three Persons,", "Blessed Trinity!"] }
+      ] },
+      { "id": "verse-2", "label": "Verse II", "slides": [
+        { "kind": "lyrics", "lines": ["Holy, holy, holy!", "Though the darkness hide Thee,", "Though the eye of sinful man", "Thy glory may not see."] },
+        { "kind": "lyrics", "lines": ["Only Thou art holy;", "There is none beside Thee.", "Perfect in power,", "in love and purity."] }
+      ] },
+      { "id": "verse-3", "label": "Verse III", "slides": [
+        { "kind": "lyrics", "lines": ["Holy, holy, holy!", "Lord, God Almighty", "All Thy works shall praise Thy name", "In earth and sky and sea."] },
+        { "kind": "lyrics", "lines": ["Holy, holy, holy!", "Merciful and mighty!", "God in three Persons,", "Blessed Trinity!"] }
+      ] },
+      { "id": "instrumental", "label": "Instrumental", "slides": [{ "kind": "blank", "lines": [] }] },
+      { "id": "bridge-1", "label": "Bridge 1", "slides": [
+        { "kind": "lyrics", "lines": ["Woe to me, was lost and unclean", "My eyes have seen", "the only holy King"] },
+        { "kind": "lyrics", "lines": ["You reached for me", "and paid the greatest price", "My sin atoned,", "now I am justified"] }
+      ] },
+      { "id": "bridge-2", "label": "Bridge 2", "slides": [
+        { "kind": "lyrics", "lines": ["From Your throne,", "Your voice it calls aloud", "Who will go,", "whom shall I send out?"] },
+        { "kind": "lyrics", "lines": ["Lord, here I am,", "use me as You will", "For all my days,", "this anthem I will raise"] }
+      ] },
+      { "id": "end", "label": "End", "slides": [{ "kind": "blank", "lines": [] }] }
+    ],
+    "flow": [
+      { "sectionId": "intro", "label": "Intro", "repeat": 2 },
+      { "sectionId": "verse-1", "label": "Verse I" },
+      { "sectionId": "verse-2", "label": "Verse II" },
+      { "sectionId": "verse-3", "label": "Verse III" },
+      { "sectionId": "instrumental", "label": "Instrumental" },
+      { "sectionId": "bridge-1", "label": "Bridge 1" },
+      { "sectionId": "bridge-2", "label": "Bridge 2" },
+      { "sectionId": "end", "label": "End" }
+    ]
+  },
+  {
+    "id": "con-la-ai",
+    "number": "02",
+    "title": "Con Là Ai?",
+    "subtitle": "Who Am I",
+    "journey": "Nhận ra sự bất xứng nhưng được yêu bởi ân điển.",
+    "theme": "amber",
+    "flowSource": "provided",
+    "sections": [
+      { "id": "intro", "label": "Intro", "slides": [{ "kind": "title", "lines": [] }] },
+      { "id": "verse-1", "label": "Verse 1", "slides": [
+        { "kind": "lyrics", "lines": ["Con là ai, mà Đấng tối cao quyền năng", "Lại muốn quan tâm tên con,", "Ngài biết nỗi đau của con"] },
+        { "kind": "lyrics", "lines": ["Con là ai, mà ánh sáng sao trời ban mai", "Lại thắp sáng đường con đi,", "Ngài biết trái tim lạc lối này"] }
+      ] },
+      { "id": "verse-2", "label": "Verse 2", "slides": [
+        { "kind": "lyrics", "lines": ["Con là ai, mà Đấng thấy con tội lỗi", "Lại ban cho đầy tình thương", "và cho con được sống lại"] },
+        { "kind": "lyrics", "lines": ["Con là ai, mà giọng nói làm dịu sóng xô", "Sẽ băng qua bão tố cuồng,", "Ngài giúp con lúc khó nguy"] }
+      ] },
+      { "id": "pre-chorus", "label": "Pre-Chorus", "slides": [
+        { "kind": "lyrics", "lines": ["Nào phải đâu vì con là ai", "mà vì những việc Ngài đã làm", "Chẳng phải nhờ sức lực con,", "mà vì Ngài là Cứu Chúa con"] }
+      ] },
+      { "id": "chorus", "label": "Chorus", "slides": [
+        { "kind": "lyrics", "lines": ["Chính con tựa như bông hoa sẽ héo tàn,", "giờ còn đây nhưng sớm mai phai nhòa", "Như cơn sóng giữa bão bùng,", "tựa một làn hơi tan"] },
+        { "kind": "lyrics", "lines": ["Chúa yêu, luôn nghe con lời khẩn cầu", "Và Ngài nâng con lúc con ngã lòng", "Và Ngài nói rằng con mãi là,", "con của Cha"] }
+      ] },
+      { "id": "interlude", "label": "Interlude", "slides": [{ "kind": "blank", "lines": [] }] },
+      { "id": "instrumental", "label": "Instrumental", "slides": [{ "kind": "blank", "lines": [] }] },
+      { "id": "tag", "label": "Tag", "slides": [{ "kind": "lyrics", "lines": ["Và Ngài nói rằng con mãi là,", "con của Cha"] }] },
+      { "id": "outro", "label": "Outro", "slides": [{ "kind": "blank", "lines": [] }] }
+    ],
+    "flow": [
+      { "sectionId": "intro", "label": "Intro", "repeat": 2 },
+      { "sectionId": "verse-1", "label": "Verse 1" },
+      { "sectionId": "pre-chorus", "label": "Pre-Chorus" },
+      { "sectionId": "chorus", "label": "Chorus" },
+      { "sectionId": "interlude", "label": "Interlude" },
+      { "sectionId": "verse-2", "label": "Verse 2" },
+      { "sectionId": "pre-chorus", "label": "Pre-Chorus" },
+      { "sectionId": "chorus", "label": "Chorus" },
+      { "sectionId": "instrumental", "label": "Instrumental", "repeat": 2 },
+      { "sectionId": "pre-chorus", "label": "Pre-Chorus" },
+      { "sectionId": "chorus", "label": "Final Chorus" },
+      { "sectionId": "tag", "label": "Tag" },
+      { "sectionId": "outro", "label": "Outro" }
+    ]
+  },
+  {
+    "id": "have-all-of-me",
+    "number": "03",
+    "title": "Have All Of Me",
+    "subtitle": "× I Have Decided",
+    "journey": "Đầu phục hoàn toàn đời sống cho Ngài.",
+    "theme": "violet",
+    "flowSource": "provided",
+    "sections": [
+      { "id": "intro", "label": "Intro", "slides": [{ "kind": "title", "lines": [] }] },
+      { "id": "verse-1", "label": "Verse I", "slides": [
+        { "kind": "lyrics", "lines": ["Con hướng mắt trông nơi Chúa", "Chúa ôi, xin dắt đưa con", "đến gần Ngài hơn nữa"] },
+        { "kind": "lyrics", "lines": ["Đời sống con hiến dâng Ngài", "Chúa ôi, xin hãy tỏ bày Ngài"] }
+      ] },
+      { "id": "verse-2", "label": "Verse II", "slides": [
+        { "kind": "lyrics", "lines": ["Con đã quyết một điều", "Chỉ Ngài, là Đấng", "con hằng luôn hướng đến"] },
+        { "kind": "lyrics", "lines": ["Chính Ngài thay đổi con", "Giê-su, chỉ mình Chúa con khao khát"] }
+      ] },
+      { "id": "verse-3", "label": "Verse III", "slides": [
+        { "kind": "lyrics", "lines": ["Con quỳ gối xuống nơi chân Chúa", "Chúa ơi, con tự do", "là khi đầu phục Chúa"] },
+        { "kind": "lyrics", "lines": ["Xiềng xích nay đã vỡ tan", "Cứu Thế, con trông ngóng", "nơi mình Chúa"] }
+      ] },
+      { "id": "chorus", "label": "Chorus", "slides": [
+        { "kind": "lyrics", "lines": ["Con nơi đây, thưa Chúa", "Nguyện dâng hết thảy tất cả", "Phó dâng mọi thứ"] },
+        { "kind": "lyrics", "lines": ["Chạy đến dưới chân Đấng Thiên Thượng", "Phước ân Ngài đã cứu con", "Dâng Giê-su tất cả mọi điều"] }
+      ] },
+      { "id": "instrumental", "label": "Instrumental", "slides": [{ "kind": "blank", "lines": [] }] },
+      { "id": "bridge", "label": "Bridge", "slides": [
+        { "kind": "lyrics", "lines": ["Giê-su, con trông mong Chúa", "Con biết rằng, Ngài bên con", "Sẽ không quay đầu,", "sẽ không lùi bước"] },
+        { "kind": "lyrics", "lines": ["Thập tự này trên vai", "Dù chỉ mình Ngài bên con", "Sẽ không quay đầu,", "sẽ không lùi bước"] }
+      ] },
+      { "id": "end", "label": "End", "slides": [{ "kind": "blank", "lines": [] }] }
+    ],
+    "flow": [
+      { "sectionId": "intro", "label": "Intro", "repeat": 2 },
+      { "sectionId": "verse-1", "label": "Verse I" },
+      { "sectionId": "verse-2", "label": "Verse II" },
+      { "sectionId": "chorus", "label": "Chorus" },
+      { "sectionId": "verse-3", "label": "Verse III" },
+      { "sectionId": "chorus", "label": "Chorus" },
+      { "sectionId": "instrumental", "label": "Instrumental", "repeat": 2 },
+      { "sectionId": "bridge", "label": "Bridge", "repeat": 3 },
+      { "sectionId": "chorus", "label": "Chorus", "repeat": 2 },
+      { "sectionId": "end", "label": "End" }
+    ]
+  },
+  {
+    "id": "nothing-but-the-blood",
+    "number": "04",
+    "title": "Nothing But The Blood",
+    "subtitle": "Huyết Báu Đấng Giê-su",
+    "journey": "Được thanh tẩy và cứu chuộc bởi huyết Chúa Giê-xu.",
+    "theme": "crimson",
+    "flowSource": "provided",
+    "sections": [
+      { "id": "intro", "label": "Intro", "slides": [{ "kind": "title", "lines": [] }] },
+      { "id": "verse-1", "label": "Verse 1", "slides": [
+        { "kind": "lyrics", "lines": ["Lòng tội này sao cho trắng băng?", "Còn gì ngoài huyết báu Đấng Giê-su", "Điều gì làm vẹn nguyên chúng con?", "Còn gì ngoài huyết báu Đấng Giê-su"] }
+      ] },
+      { "id": "verse-2", "label": "Verse 2", "slides": [
+        { "kind": "lyrics", "lines": ["Mọi tội tình nay được thứ tha", "Đều nhờ vào huyết báu Đấng Giê-su", "Mọi sự nhục ô nay biến tan", "Đều nhờ vào huyết báu Đấng Giê-su"] }
+      ] },
+      { "id": "verse-3", "label": "Verse 3", "slides": [
+        { "kind": "lyrics", "lines": ["Điều gì sẽ chuộc lấy chúng con?", "Chẳng gì ngoài huyết báu Đấng Giê-su", "Chẳng phải từ việc tốt chúng con", "Chẳng gì ngoài huyết báu Đấng Giê-su"] }
+      ] },
+      { "id": "chorus", "label": "Chorus", "slides": [
+        { "kind": "lyrics", "lines": ["Quý thay là huyết đã rơi", "Cho con sạch trong hơn tuyết", "Ấy chẳng nhờ chi khác đâu", "Là nhờ vào huyết báu Đấng Giê-su"] }
+      ] },
+      { "id": "instrumental", "label": "Instrumental", "slides": [{ "kind": "blank", "lines": [] }] },
+      { "id": "interlude", "label": "Interlude", "slides": [{ "kind": "blank", "lines": [] }] },
+      { "id": "tag", "label": "Tag", "slides": [{ "kind": "lyrics", "lines": ["Ấy chẳng nhờ chi khác đâu", "Là nhờ vào huyết báu Đấng Giê-su"] }] },
+      { "id": "end", "label": "End", "slides": [{ "kind": "blank", "lines": [] }] }
+    ],
+    "flow": [
+      { "sectionId": "intro", "label": "Intro", "repeat": 2 },
+      { "sectionId": "verse-1", "label": "Verse 1" },
+      { "sectionId": "chorus", "label": "Chorus" },
+      { "sectionId": "verse-1", "label": "Verse 1" },
+      { "sectionId": "verse-2", "label": "Verse 2" },
+      { "sectionId": "chorus", "label": "Chorus", "repeat": 2 },
+      { "sectionId": "instrumental", "label": "Instrumental" },
+      { "sectionId": "chorus", "label": "Chorus", "repeat": 2 },
+      { "sectionId": "interlude", "label": "Interlude" },
+      { "sectionId": "verse-3", "label": "Verse 3" },
+      { "sectionId": "chorus", "label": "Final Chorus", "repeat": 2 },
+      { "sectionId": "tag", "label": "Tag" },
+      { "sectionId": "end", "label": "End" }
+    ]
+  },
+  {
+    "id": "friend-of-god",
+    "number": "05",
+    "title": "Friend Of God",
+    "subtitle": "Giê-su Yêu Ta",
+    "journey": "Bước vào mối tương giao gần gũi với Đức Chúa Trời như một người bạn.",
+    "theme": "emerald",
+    "flowSource": "inferred",
+    "sections": [
+      { "id": "intro", "label": "Intro", "slides": [{ "kind": "title", "lines": [] }] },
+      { "id": "verse-1", "label": "Verse 1", "slides": [
+        { "kind": "bilingual", "lines": ["Lạy Cha yêu, con có chi"], "secondaryLines": ["Who am I that You are mindful of me"] },
+        { "kind": "bilingual", "lines": ["Khiến cho Ngài yêu mến", "Khiến cho Ngài nghe đến con kêu xin"], "secondaryLines": ["That You hear me when I call"] }
+      ] },
+      { "id": "verse-2", "label": "Verse 2", "slides": [
+        { "kind": "bilingual", "lines": ["Lạ thay Cha luôn ở bên", "lắng nghe lời cầu xin"], "secondaryLines": ["Is it true that You are thinking of me"] },
+        { "kind": "bilingual", "lines": ["Chúa yêu con vô bến,", "diệu thay Chúa con"], "secondaryLines": ["How You love me", "It’s amazing"] }
+      ] },
+      { "id": "chorus", "label": "Chorus", "slides": [
+        { "kind": "bilingual", "lines": ["Ôi Giê-su ta bạn hiền", "Ôi Giê-su ta bạn hiền"], "secondaryLines": ["I am a friend of God", "I am a friend of God"] },
+        { "kind": "bilingual", "lines": ["Giê-su yêu ta,", "Ngài gọi ta như bạn thân"], "secondaryLines": ["I am a friend of God,", "You call me friend"] }
+      ] },
+      { "id": "bridge", "label": "Bridge", "slides": [
+        { "kind": "bilingual", "lines": ["Oai nghi năng quyền,", "vinh quang thay Ngài"], "secondaryLines": ["God Almighty", "Lord of glory"] },
+        { "kind": "bilingual", "lines": ["Cha luôn chăm sóc chúng con", "Tình Ngài thật chan chứa"], "secondaryLines": ["You have called me friend"] }
+      ] },
+      { "id": "end", "label": "End", "slides": [{ "kind": "blank", "lines": [] }] }
+    ],
+    "flow": [
+      { "sectionId": "intro", "label": "Intro" },
+      { "sectionId": "verse-1", "label": "Verse 1" },
+      { "sectionId": "verse-2", "label": "Verse 2" },
+      { "sectionId": "chorus", "label": "Chorus", "repeat": 2 },
+      { "sectionId": "bridge", "label": "Bridge", "repeat": 2 },
+      { "sectionId": "chorus", "label": "Chorus", "repeat": 2 },
+      { "sectionId": "end", "label": "End" }
+    ]
+  }
+]

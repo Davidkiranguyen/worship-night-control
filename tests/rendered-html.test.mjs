@@ -1,0 +1,67 @@
+import assert from "node:assert/strict";
+import { readFile } from "node:fs/promises";
+import test from "node:test";
+
+async function render(pathname = "/") {
+  const workerUrl = new URL("../dist/server/index.js", import.meta.url);
+  workerUrl.searchParams.set("test", `${process.pid}-${Date.now()}-${pathname}`);
+  const { default: worker } = await import(workerUrl.href);
+
+  return worker.fetch(
+    new Request(`http://localhost${pathname}`, { headers: { accept: "text/html" } }),
+    { ASSETS: { fetch: async () => new Response("Not found", { status: 404 }) } },
+    { waitUntil() {}, passThroughOnException() {} },
+  );
+}
+
+function buildSequence(song) {
+  return song.flow.flatMap((step) => {
+    const section = song.sections.find((item) => item.id === step.sectionId);
+    assert.ok(section, `Missing section ${step.sectionId} in ${song.title}`);
+    return Array.from({ length: step.repeat ?? 1 }, () => section.slides).flat();
+  });
+}
+
+test("renders both operator and audience routes", async () => {
+  const [operator, audience] = await Promise.all([render("/"), render("/audience")]);
+  assert.equal(operator.status, 200);
+  assert.equal(audience.status, 200);
+
+  const operatorHtml = await operator.text();
+  const audienceHtml = await audience.text();
+  assert.match(operatorHtml, /Worship Night — Presentation Control/);
+  assert.match(operatorHtml, /Presentation Control/);
+  assert.doesNotMatch(operatorHtml, /codex-preview|react-loading-skeleton/i);
+  assert.match(audienceHtml, /Worship Night — Presentation Control/);
+});
+
+test("keeps all five songs, exact flows, and projection-safe line counts", async () => {
+  const songs = JSON.parse(await readFile(new URL("../app/worship-data.json", import.meta.url), "utf8"));
+  assert.equal(songs.length, 5);
+  assert.deepEqual(
+    songs.map((song) => song.title),
+    ["Holy, Holy, Holy", "Con Là Ai?", "Have All Of Me", "Nothing But The Blood", "Friend Of God"],
+  );
+
+  const sequences = songs.map(buildSequence);
+  assert.equal(sequences.reduce((sum, sequence) => sum + sequence.length, 0), 94);
+  for (const sequence of sequences) {
+    for (const slide of sequence) {
+      assert.ok(slide.lines.length <= 4, "A slide has more than four primary lyric lines");
+      assert.ok((slide.secondaryLines?.length ?? 0) <= 2, "A slide has too many translation lines");
+    }
+  }
+});
+
+test("exports a 94-page Canva-ready presentation artifact", async () => {
+  const html = await readFile(new URL("../exports/worship-night-canva.html", import.meta.url), "utf8");
+  const pageCount = (html.match(/data-document-role="page"/g) ?? []).length;
+  assert.equal(pageCount, 94);
+  assert.match(html, /data-speaker-notes=/);
+  assert.match(html, /WORSHIP NIGHT/);
+});
+
+test("ships a bespoke social preview image", async () => {
+  const image = await readFile(new URL("../public/og.png", import.meta.url));
+  assert.ok(image.length > 100_000);
+});
