@@ -736,6 +736,14 @@ button:focus-visible {
   font-size: calc(clamp(35px, 4.35vw, 84px) * var(--font-scale));
 }
 
+.lyrics-frame.lyrics-medium p {
+  font-size: calc(clamp(40px, 4.5vw, 86px) * var(--font-scale));
+}
+
+.lyrics-frame.lyrics-long p {
+  font-size: calc(clamp(36px, 3.8vw, 74px) * var(--font-scale));
+}
+
 .bilingual-frame {
   display: grid;
   justify-items: center;
@@ -779,6 +787,18 @@ button:focus-visible {
 .presentation-surface.is-preview .lyrics-frame,
 .presentation-surface.is-preview .bilingual-frame {
   transform: translateZ(0);
+}
+
+.presentation-surface.is-preview .lyrics-frame p {
+  font-size: calc(clamp(22px, 3.05vw, 50px) * var(--font-scale));
+}
+
+.presentation-surface.is-preview .lyrics-frame.lyrics-medium p {
+  font-size: calc(clamp(20px, 2.75vw, 44px) * var(--font-scale));
+}
+
+.presentation-surface.is-preview .lyrics-frame.lyrics-long p {
+  font-size: calc(clamp(18px, 2.45vw, 38px) * var(--font-scale));
 }
 
 .audience-page {

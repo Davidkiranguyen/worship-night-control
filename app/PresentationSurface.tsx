@@ -18,6 +18,9 @@ export function PresentationSurface({
 }: PresentationSurfaceProps) {
   const style = { "--font-scale": fontScale } as CSSProperties;
   const { slide } = frame;
+  const longestPrimaryLine = Math.max(...slide.lines.map((line) => line.length), 0);
+  const lyricDensity =
+    longestPrimaryLine > 31 ? "lyrics-long" : longestPrimaryLine > 23 ? "lyrics-medium" : "lyrics-short";
 
   return (
     <div
@@ -40,7 +43,7 @@ export function PresentationSurface({
       )}
 
       {!blackout && slide.kind === "lyrics" && (
-        <div className={`lyrics-frame lines-${slide.lines.length}`}>
+        <div className={`lyrics-frame lines-${slide.lines.length} ${lyricDensity}`}>
           {slide.lines.map((line, index) => (
             <p key={`${line}-${index}`}>{line}</p>
           ))}

@@ -52,7 +52,9 @@ const renderSlideBody = (song, frame) => {
   if (slide.kind === "bilingual") {
     return `<div class="bilingual"><div class="primary">${slide.lines.map((line) => `<p>${escapeHtml(line)}</p>`).join("")}</div><div class="rule short"></div><div class="secondary">${(slide.secondaryLines ?? []).map((line) => `<p>${escapeHtml(line)}</p>`).join("")}</div></div>`;
   }
-  return `<div class="lyrics count-${slide.lines.length}">${slide.lines.map((line) => `<p>${escapeHtml(line)}</p>`).join("")}</div>`;
+  const longest = Math.max(...slide.lines.map((line) => line.length), 0);
+  const density = longest > 31 ? "density-long" : longest > 23 ? "density-medium" : "density-short";
+  return `<div class="lyrics count-${slide.lines.length} ${density}">${slide.lines.map((line) => `<p>${escapeHtml(line)}</p>`).join("")}</div>`;
 };
 
 let pageNumber = 0;
@@ -100,7 +102,7 @@ const html = `<!doctype html>
     .title-wrap,.lyrics,.bilingual{position:relative;z-index:2;width:1080px;text-align:center;text-shadow:0 4px 28px rgba(0,0,0,.56)}
     .title-wrap{display:flex;flex-direction:column;align-items:center}.eyebrow{color:var(--accent);font-size:17px;font-weight:800;letter-spacing:.42em}.rule{width:54px;height:2px;margin:25px 0 28px;background:var(--accent);box-shadow:0 0 18px var(--accent)}
     .title-wrap h1{max-width:1100px;margin:0;font-family:Georgia,"Times New Roman",serif;font-size:96px;line-height:.98;font-weight:500;letter-spacing:-.045em}.title-wrap p{margin:21px 0 0;color:rgba(255,255,255,.66);font-size:29px;letter-spacing:.06em}
-    .lyrics{display:flex;flex-direction:column;gap:12px}.lyrics p{margin:0;font-size:68px;line-height:1.08;font-weight:750;letter-spacing:-.035em}.lyrics.count-4 p{font-size:58px}
+    .lyrics{display:flex;flex-direction:column;gap:12px}.lyrics p{margin:0;font-size:78px;line-height:1.08;font-weight:750;letter-spacing:-.035em}.lyrics.density-medium p{font-size:68px}.lyrics.density-long p{font-size:58px}
     .bilingual{display:flex;flex-direction:column;align-items:center;gap:21px}.primary,.secondary{display:flex;flex-direction:column;gap:7px}.primary p,.secondary p{margin:0}.primary p{font-size:65px;line-height:1.06;font-weight:780;letter-spacing:-.04em}.secondary p{color:rgba(255,255,255,.78);font-family:Georgia,"Times New Roman",serif;font-size:39px;line-height:1.08;font-style:italic}.rule.short{width:44px;margin:2px 0;height:2px}
   </style>
 </head>

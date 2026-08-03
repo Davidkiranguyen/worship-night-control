@@ -10,25 +10,36 @@
     "sections": [
       { "id": "intro", "label": "Intro", "slides": [{ "kind": "title", "lines": [] }] },
       { "id": "verse-1", "label": "Verse I", "slides": [
-        { "kind": "lyrics", "lines": ["Holy, holy, holy! Lord God Almighty!", "Early in the morning our song shall rise to Thee"] },
-        { "kind": "lyrics", "lines": ["Holy, holy, holy! Merciful and mighty!", "God in three Persons, blessed Trinity!"] }
+        { "kind": "lyrics", "lines": ["Holy, holy, holy!", "Lord God Almighty!"] },
+        { "kind": "lyrics", "lines": ["Early in the morning", "our song shall rise to Thee"] },
+        { "kind": "lyrics", "lines": ["Holy, holy, holy!", "Merciful and mighty!"] },
+        { "kind": "lyrics", "lines": ["God in three Persons,", "blessed Trinity!"] }
       ] },
       { "id": "verse-2", "label": "Verse II", "slides": [
-        { "kind": "lyrics", "lines": ["Holy, holy, holy! Though the darkness hide Thee", "Though the eye of sinful man, Thy glory may not see"] },
-        { "kind": "lyrics", "lines": ["Only Thou art holy, there is none beside Thee", "Perfect in pow’r, in love, and purity"] }
+        { "kind": "lyrics", "lines": ["Holy, holy, holy!", "Though the darkness hide Thee"] },
+        { "kind": "lyrics", "lines": ["Though the eye of sinful man,", "Thy glory may not see"] },
+        { "kind": "lyrics", "lines": ["Only Thou art holy,", "there is none beside Thee"] },
+        { "kind": "lyrics", "lines": ["Perfect in pow’r,", "in love, and purity"] }
       ] },
       { "id": "verse-3", "label": "Verse III", "slides": [
-        { "kind": "lyrics", "lines": ["Holy, holy, holy! Lord God Almighty!", "All Thy works shall praise Thy name, in earth and sky and sea"] },
-        { "kind": "lyrics", "lines": ["Holy, holy, holy! Merciful and mighty!", "God in three Persons, blessed Trinity!", "Blessed Trinity!"] }
+        { "kind": "lyrics", "lines": ["Holy, holy, holy!", "Lord God Almighty!"] },
+        { "kind": "lyrics", "lines": ["All Thy works shall praise Thy name,", "in earth and sky and sea"] },
+        { "kind": "lyrics", "lines": ["Holy, holy, holy!", "Merciful and mighty!"] },
+        { "kind": "lyrics", "lines": ["God in three Persons,", "blessed Trinity!"] },
+        { "kind": "lyrics", "lines": ["Blessed Trinity!"] }
       ] },
       { "id": "instrumental", "label": "Instrumental", "slides": [{ "kind": "blank", "lines": [] }] },
       { "id": "bridge-1", "label": "Bridge 1", "slides": [
-        { "kind": "lyrics", "lines": ["Woe to me was lost and unclean", "My eyes have seen the only holy King"] },
-        { "kind": "lyrics", "lines": ["You reached for me and paid the greatest price", "My sin atoned now I am justified"] }
+        { "kind": "lyrics", "lines": ["Woe to me", "was lost and unclean"] },
+        { "kind": "lyrics", "lines": ["My eyes have seen", "the only holy King"] },
+        { "kind": "lyrics", "lines": ["You reached for me", "and paid the greatest price"] },
+        { "kind": "lyrics", "lines": ["My sin atoned", "now I am justified"] }
       ] },
       { "id": "bridge-2", "label": "Bridge 2", "slides": [
-        { "kind": "lyrics", "lines": ["From Your throne Your voice it calls aloud", "“Who will go? Whom shall I send now?”"] },
-        { "kind": "lyrics", "lines": ["Lord, here I am use me as You will", "For all my days this anthem I will raise"] }
+        { "kind": "lyrics", "lines": ["From Your throne", "Your voice it calls aloud"] },
+        { "kind": "lyrics", "lines": ["“Who will go?", "Whom shall I send now?”"] },
+        { "kind": "lyrics", "lines": ["Lord, here I am", "use me as You will"] },
+        { "kind": "lyrics", "lines": ["For all my days", "this anthem I will raise"] }
       ] },
       { "id": "tag", "label": "Tag", "slides": [{ "kind": "lyrics", "lines": ["Holy, holy, holy"] }] },
       { "id": "end", "label": "End", "slides": [{ "kind": "blank", "lines": [] }] }
@@ -56,23 +67,32 @@
     "sections": [
       { "id": "intro", "label": "Intro", "slides": [{ "kind": "title", "lines": [] }] },
       { "id": "verse-1", "label": "Verse 1", "slides": [
-        { "kind": "lyrics", "lines": ["Con là ai, mà Đấng tối cao quyền năng", "Lại muốn quan tâm tên con,", "Ngài biết nỗi đau của con"] },
-        { "kind": "lyrics", "lines": ["Con là ai, mà ánh sáng sao trời ban mai", "Lại thắp sáng đường con đi,", "Ngài biết trái tim lạc lối này"] }
+        { "kind": "lyrics", "lines": ["Con là ai,", "mà Đấng tối cao quyền năng"] },
+        { "kind": "lyrics", "lines": ["Lại muốn quan tâm tên con,", "Ngài biết nỗi đau của con"] },
+        { "kind": "lyrics", "lines": ["Con là ai,", "mà ánh sáng sao trời ban mai"] },
+        { "kind": "lyrics", "lines": ["Lại thắp sáng đường con đi,", "Ngài biết trái tim lạc lối này"] }
       ] },
       { "id": "verse-2", "label": "Verse 2", "slides": [
-        { "kind": "lyrics", "lines": ["Con là ai, mà Đấng thấy con tội lỗi", "Lại ban cho đầy tình thương", "và cho con được sống lại"] },
-        { "kind": "lyrics", "lines": ["Con là ai, mà giọng nói làm dịu sóng xô", "Sẽ băng qua bão tố cuồng,", "Ngài giúp con lúc khó nguy"] }
+        { "kind": "lyrics", "lines": ["Con là ai,", "mà Đấng thấy con tội lỗi"] },
+        { "kind": "lyrics", "lines": ["Lại ban cho đầy tình thương", "và cho con được sống lại"] },
+        { "kind": "lyrics", "lines": ["Con là ai,", "mà giọng nói làm dịu sóng xô"] },
+        { "kind": "lyrics", "lines": ["Sẽ băng qua bão tố cuồng,", "Ngài giúp con lúc khó nguy"] }
       ] },
       { "id": "pre-chorus", "label": "Pre-Chorus", "slides": [
-        { "kind": "lyrics", "lines": ["Nào phải đâu vì con là ai", "mà vì những việc Ngài đã làm", "Chẳng phải nhờ sức lực con,", "mà vì Ngài là Cứu Chúa con"] }
+        { "kind": "lyrics", "lines": ["Nào phải đâu vì con là ai", "mà vì những việc Ngài đã làm"] },
+        { "kind": "lyrics", "lines": ["Chẳng phải nhờ sức lực con,", "mà vì Ngài là Cứu Chúa con"] }
       ] },
       { "id": "chorus", "label": "Chorus", "slides": [
-        { "kind": "lyrics", "lines": ["Chính con tựa như bông hoa sẽ héo tàn,", "giờ còn đây nhưng sớm mai phai nhòa", "Như cơn sóng giữa bão bùng,", "tựa một làn hơi tan"] },
-        { "kind": "lyrics", "lines": ["Chúa yêu, luôn nghe con lời khẩn cầu", "Và Ngài nâng con lúc con ngã lòng", "Và Ngài nói rằng con mãi là,", "con của Cha"] }
+        { "kind": "lyrics", "lines": ["Chính con tựa như bông hoa", "sẽ héo tàn"] },
+        { "kind": "lyrics", "lines": ["giờ còn đây", "nhưng sớm mai phai nhòa"] },
+        { "kind": "lyrics", "lines": ["Như cơn sóng giữa bão bùng,", "tựa một làn hơi tan"] },
+        { "kind": "lyrics", "lines": ["Chúa yêu, luôn nghe con", "lời khẩn cầu"] },
+        { "kind": "lyrics", "lines": ["Và Ngài nâng con", "lúc con ngã lòng"] },
+        { "kind": "lyrics", "lines": ["Và Ngài nói rằng", "con mãi là con của Cha"] }
       ] },
       { "id": "interlude", "label": "Interlude", "slides": [{ "kind": "blank", "lines": [] }] },
       { "id": "instrumental", "label": "Instrumental", "slides": [{ "kind": "blank", "lines": [] }] },
-      { "id": "tag", "label": "Tag", "slides": [{ "kind": "lyrics", "lines": ["Và Ngài nói rằng con mãi là,", "con của Cha"] }] },
+      { "id": "tag", "label": "Tag", "slides": [{ "kind": "lyrics", "lines": ["Và Ngài nói rằng", "con mãi là con của Cha"] }] },
       { "id": "outro", "label": "Outro", "slides": [{ "kind": "blank", "lines": [] }] }
     ],
     "flow": [
@@ -102,25 +122,33 @@
     "sections": [
       { "id": "intro", "label": "Intro", "slides": [{ "kind": "title", "lines": [] }] },
       { "id": "verse-1", "label": "Verse I", "slides": [
-        { "kind": "lyrics", "lines": ["Con hướng mắt trông nơi Chúa", "Chúa ôi, xin dắt đưa con", "đến gần Ngài hơn nữa"] },
-        { "kind": "lyrics", "lines": ["Đời sống con hiến dâng Ngài", "Chúa ôi, xin hãy tỏ bày Ngài"] }
+        { "kind": "lyrics", "lines": ["Con hướng mắt trông nơi Chúa"] },
+        { "kind": "lyrics", "lines": ["Chúa ơi, xin dắt đưa con", "đến gần Ngài hơn nữa"] },
+        { "kind": "lyrics", "lines": ["Đời sống con hiến dâng Ngài", "Chúa ơi, xin hãy tỏ bày Ngài"] }
       ] },
       { "id": "verse-2", "label": "Verse II", "slides": [
-        { "kind": "lyrics", "lines": ["Con đã quyết một điều", "Chỉ Ngài, là Đấng", "con hằng luôn hướng đến"] },
-        { "kind": "lyrics", "lines": ["Chính Ngài thay đổi con", "Giê-su, chỉ mình Chúa con khao khát"] }
+        { "kind": "lyrics", "lines": ["Con đã quyết một điều", "Chỉ Ngài là Đấng"] },
+        { "kind": "lyrics", "lines": ["con hằng luôn hướng đến", "Chính Ngài thay đổi con"] },
+        { "kind": "lyrics", "lines": ["Giê-su, chỉ mình Chúa", "con khao khát"] }
       ] },
       { "id": "verse-3", "label": "Verse III", "slides": [
-        { "kind": "lyrics", "lines": ["Con quỳ gối xuống nơi chân Chúa", "Chúa ơi, con tự do", "là khi đầu phục Chúa"] },
-        { "kind": "lyrics", "lines": ["Xiềng xích nay đã vỡ tan", "Cứu Thế, con trông ngóng", "nơi mình Chúa"] }
+        { "kind": "lyrics", "lines": ["Con quỳ gối xuống nơi chân Chúa"] },
+        { "kind": "lyrics", "lines": ["Chúa ơi, con tự do", "là khi đầu phục Chúa"] },
+        { "kind": "lyrics", "lines": ["Xiềng xích nay đã vỡ tan"] },
+        { "kind": "lyrics", "lines": ["Cứu Thế, con trông ngóng", "nơi mình Chúa"] }
       ] },
       { "id": "chorus", "label": "Chorus", "slides": [
-        { "kind": "lyrics", "lines": ["Con nơi đây, thưa Chúa", "Nguyện dâng hết thảy tất cả", "Phó dâng mọi thứ"] },
-        { "kind": "lyrics", "lines": ["Chạy đến dưới chân Đấng Thiên Thượng", "Phước ân Ngài đã cứu con", "Dâng Giê-su tất cả mọi điều"] }
+        { "kind": "lyrics", "lines": ["Con nơi đây, thưa Chúa", "Nguyện dâng hết thảy tất cả"] },
+        { "kind": "lyrics", "lines": ["Phó dâng mọi thứ", "Chạy đến dưới chân"] },
+        { "kind": "lyrics", "lines": ["Đấng Thiên Thượng", "Phước ân Ngài đã cứu con"] },
+        { "kind": "lyrics", "lines": ["Dâng Giê-su tất cả mọi điều"] }
       ] },
       { "id": "instrumental", "label": "Instrumental", "slides": [{ "kind": "blank", "lines": [] }] },
       { "id": "bridge", "label": "Bridge", "slides": [
-        { "kind": "lyrics", "lines": ["Giê-su, con trông mong Chúa", "Con biết rằng, Ngài bên con", "Sẽ không quay đầu,", "sẽ không lùi bước"] },
-        { "kind": "lyrics", "lines": ["Thập tự này trên vai", "Dù chỉ mình Ngài bên con", "Sẽ không quay đầu,", "sẽ không lùi bước"] }
+        { "kind": "lyrics", "lines": ["Giê-su, con trông mong Chúa", "Con biết rằng Ngài bên con"] },
+        { "kind": "lyrics", "lines": ["Sẽ không quay đầu", "sẽ không lùi bước"] },
+        { "kind": "lyrics", "lines": ["Thập tự này trên vai", "Dù chỉ mình Ngài bên con"] },
+        { "kind": "lyrics", "lines": ["Sẽ không quay đầu", "sẽ không lùi bước"] }
       ] },
       { "id": "end", "label": "End", "slides": [{ "kind": "blank", "lines": [] }] }
     ],
@@ -148,20 +176,31 @@
     "sections": [
       { "id": "intro", "label": "Intro", "slides": [{ "kind": "title", "lines": [] }] },
       { "id": "verse-1", "label": "Verse 1", "slides": [
-        { "kind": "lyrics", "lines": ["Lòng tội này sao cho trắng băng?", "Còn gì ngoài huyết báu Đấng Giê-su", "Điều gì làm vẹn nguyên chúng con?", "Còn gì ngoài huyết báu Đấng Giê-su"] }
+        { "kind": "lyrics", "lines": ["Lòng tội này", "sao cho trắng băng?"] },
+        { "kind": "lyrics", "lines": ["Còn gì ngoài huyết báu", "Đấng Giê-su"] },
+        { "kind": "lyrics", "lines": ["Điều gì làm vẹn nguyên", "chúng con?"] },
+        { "kind": "lyrics", "lines": ["Còn gì ngoài huyết báu", "Đấng Giê-su"] }
       ] },
       { "id": "verse-2", "label": "Verse 2", "slides": [
-        { "kind": "lyrics", "lines": ["Mọi tội tình nay được thứ tha", "Đều nhờ vào huyết báu Đấng Giê-su", "Mọi sự nhục ô nay biến tan", "Đều nhờ vào huyết báu Đấng Giê-su"] }
+        { "kind": "lyrics", "lines": ["Mọi tội tình nay", "được thứ tha"] },
+        { "kind": "lyrics", "lines": ["Đều nhờ vào huyết báu", "Đấng Giê-su"] },
+        { "kind": "lyrics", "lines": ["Mọi sự nhục ô", "nay biến tan"] },
+        { "kind": "lyrics", "lines": ["Đều nhờ vào huyết báu", "Đấng Giê-su"] }
       ] },
       { "id": "verse-3", "label": "Verse 3", "slides": [
-        { "kind": "lyrics", "lines": ["Điều gì sẽ chuộc lấy chúng con?", "Chẳng gì ngoài huyết báu Đấng Giê-su", "Chẳng phải từ việc tốt chúng con", "Chẳng gì ngoài huyết báu Đấng Giê-su"] }
+        { "kind": "lyrics", "lines": ["Điều gì sẽ chuộc lấy", "chúng con?"] },
+        { "kind": "lyrics", "lines": ["Chẳng gì ngoài huyết báu", "Đấng Giê-su"] },
+        { "kind": "lyrics", "lines": ["Chẳng phải từ việc tốt", "chúng con"] },
+        { "kind": "lyrics", "lines": ["Chẳng gì ngoài huyết báu", "Đấng Giê-su"] }
       ] },
       { "id": "chorus", "label": "Chorus", "slides": [
-        { "kind": "lyrics", "lines": ["Quý thay là huyết đã rơi", "Cho con sạch trong hơn tuyết", "Ấy chẳng nhờ chi khác đâu", "Là nhờ vào huyết báu Đấng Giê-su"] }
+        { "kind": "lyrics", "lines": ["Quý thay là huyết đã rơi", "Cho con sạch trong hơn tuyết"] },
+        { "kind": "lyrics", "lines": ["Ấy chẳng nhờ chi khác đâu"] },
+        { "kind": "lyrics", "lines": ["Là nhờ vào huyết báu", "Đấng Giê-su"] }
       ] },
       { "id": "instrumental", "label": "Instrumental", "slides": [{ "kind": "blank", "lines": [] }] },
       { "id": "interlude", "label": "Interlude", "slides": [{ "kind": "blank", "lines": [] }] },
-      { "id": "tag", "label": "Tag", "slides": [{ "kind": "lyrics", "lines": ["Ấy chẳng nhờ chi khác đâu", "Là nhờ vào huyết báu Đấng Giê-su"] }] },
+      { "id": "tag", "label": "Tag", "slides": [{ "kind": "lyrics", "lines": ["Là nhờ vào huyết báu", "Đấng Giê-su"] }] },
       { "id": "end", "label": "End", "slides": [{ "kind": "blank", "lines": [] }] }
     ],
     "flow": [
@@ -191,8 +230,8 @@
     "sections": [
       { "id": "intro", "label": "Intro", "slides": [{ "kind": "title", "lines": [] }] },
       { "id": "verse-1", "label": "Verse 1", "slides": [
-        { "kind": "bilingual", "lines": ["Lạy Cha yêu, con có chi"], "secondaryLines": ["Who am I that You are mindful of me"] },
-        { "kind": "bilingual", "lines": ["Khiến cho Ngài yêu mến", "Khiến cho Ngài nghe đến con kêu xin"], "secondaryLines": ["That You hear me when I call"] }
+        { "kind": "bilingual", "lines": ["Lạy Cha yêu, con có chi", "Khiến cho Ngài yêu mến"], "secondaryLines": ["Who am I that You are mindful of me"] },
+        { "kind": "bilingual", "lines": ["Khiến cho Ngài nghe đến", "con kêu xin"], "secondaryLines": ["That You hear me when I call"] }
       ] },
       { "id": "verse-2", "label": "Verse 2", "slides": [
         { "kind": "bilingual", "lines": ["Lạ thay Cha luôn ở bên", "lắng nghe lời cầu xin"], "secondaryLines": ["Is it true that You are thinking of me"] },
