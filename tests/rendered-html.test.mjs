@@ -44,11 +44,33 @@ test("keeps all five songs, exact flows, and projection-safe line counts", async
   );
 
   const sequences = songs.map(buildSequence);
-  assert.equal(sequences.reduce((sum, sequence) => sum + sequence.length, 0), 169);
+  assert.equal(sequences.reduce((sum, sequence) => sum + sequence.length, 0), 173);
   const holy = songs[0];
   const holyTag = holy.sections.find((section) => section.id === "tag");
   assert.deepEqual(holyTag?.slides[0]?.lines, ["Holy, holy, holy"]);
   assert.equal(holy.flow.at(-2)?.sectionId, "tag");
+  const friendOfGod = songs[4];
+  assert.deepEqual(
+    friendOfGod.flow.map((step) => step.sectionId),
+    [
+      "intro",
+      "verse-1-vi",
+      "verse-2-vi",
+      "chorus-vi",
+      "bridge-vi",
+      "verse-1-en",
+      "verse-2-en",
+      "chorus-en",
+      "bridge-en",
+      "end",
+    ],
+  );
+  assert.ok(
+    friendOfGod.sections.every((section) =>
+      section.slides.every((slide) => slide.kind !== "bilingual" && !slide.secondaryLines),
+    ),
+    "Friend Of God must keep Vietnamese and English on separate slides",
+  );
   for (const sequence of sequences) {
     for (const slide of sequence) {
       assert.ok(slide.lines.length <= 2, "A slide has more than two primary lyric lines");
@@ -61,10 +83,10 @@ test("keeps all five songs, exact flows, and projection-safe line counts", async
   }
 });
 
-test("exports a 169-page Canva-ready presentation artifact", async () => {
+test("exports a 173-page Canva-ready presentation artifact", async () => {
   const html = await readFile(new URL("../exports/worship-night-canva.html", import.meta.url), "utf8");
   const pageCount = (html.match(/data-document-role="page"/g) ?? []).length;
-  assert.equal(pageCount, 169);
+  assert.equal(pageCount, 173);
   assert.match(html, /data-speaker-notes=/);
   assert.match(html, /WORSHIP NIGHT/);
 });

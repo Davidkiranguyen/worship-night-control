@@ -226,34 +226,55 @@
     "subtitle": "Giê-su Yêu Ta",
     "journey": "Bước vào mối tương giao gần gũi với Đức Chúa Trời như một người bạn.",
     "theme": "emerald",
-    "flowSource": "inferred",
+    "flowSource": "provided",
     "sections": [
       { "id": "intro", "label": "Intro", "slides": [{ "kind": "title", "lines": [] }] },
-      { "id": "verse-1", "label": "Verse 1", "slides": [
-        { "kind": "bilingual", "lines": ["Lạy Cha yêu, con có chi", "Khiến cho Ngài yêu mến"], "secondaryLines": ["Who am I that You are mindful of me"] },
-        { "kind": "bilingual", "lines": ["Khiến cho Ngài nghe đến", "con kêu xin"], "secondaryLines": ["That You hear me when I call"] }
+      { "id": "verse-1-vi", "label": "Verse 1 — Tiếng Việt", "slides": [
+        { "kind": "lyrics", "lines": ["Lạy Cha yêu, con có chi", "Khiến cho Ngài yêu mến"] },
+        { "kind": "lyrics", "lines": ["Khiến cho Ngài nghe đến", "con kêu xin"] }
       ] },
-      { "id": "verse-2", "label": "Verse 2", "slides": [
-        { "kind": "bilingual", "lines": ["Lạ thay Cha luôn ở bên", "lắng nghe lời cầu xin"], "secondaryLines": ["Is it true that You are thinking of me"] },
-        { "kind": "bilingual", "lines": ["Chúa yêu con vô bến,", "diệu thay Chúa con"], "secondaryLines": ["How You love me", "It’s amazing"] }
+      { "id": "verse-2-vi", "label": "Verse 2 — Tiếng Việt", "slides": [
+        { "kind": "lyrics", "lines": ["Lạ thay Cha luôn ở bên", "lắng nghe lời cầu xin"] },
+        { "kind": "lyrics", "lines": ["Chúa yêu con vô bến,", "Diệu thay Chúa con"] }
       ] },
-      { "id": "chorus", "label": "Chorus", "slides": [
-        { "kind": "bilingual", "lines": ["Ôi Giê-su ta bạn hiền", "Ôi Giê-su ta bạn hiền"], "secondaryLines": ["I am a friend of God", "I am a friend of God"] },
-        { "kind": "bilingual", "lines": ["Giê-su yêu ta,", "Ngài gọi ta như bạn thân"], "secondaryLines": ["I am a friend of God,", "You call me friend"] }
+      { "id": "chorus-vi", "label": "Chorus — Tiếng Việt", "slides": [
+        { "kind": "lyrics", "lines": ["Ôi Giê-su ta bạn hiền", "Ôi Giê-su ta bạn hiền"] },
+        { "kind": "lyrics", "lines": ["Giê-su yêu ta,", "Ngài gọi ta như bạn thân."] }
       ] },
-      { "id": "bridge", "label": "Bridge", "slides": [
-        { "kind": "bilingual", "lines": ["Oai nghi năng quyền,", "vinh quang thay Ngài"], "secondaryLines": ["God Almighty", "Lord of glory"] },
-        { "kind": "bilingual", "lines": ["Cha luôn chăm sóc chúng con", "Tình Ngài thật chan chứa"], "secondaryLines": ["You have called me friend"] }
+      { "id": "bridge-vi", "label": "Bridge — Tiếng Việt", "slides": [
+        { "kind": "lyrics", "lines": ["Oai nghi năng quyền,", "Vinh quang thay Ngài"] },
+        { "kind": "lyrics", "lines": ["Cha luôn chăm sóc chúng con"] },
+        { "kind": "lyrics", "lines": ["Oai nghi năng quyền,", "Vinh quang thay Ngài,"] },
+        { "kind": "lyrics", "lines": ["Tình Ngài thật chan chứa"] }
+      ] },
+      { "id": "verse-1-en", "label": "Verse 1 — English", "slides": [
+        { "kind": "lyrics", "lines": ["Who am I that You are", "Mindful of me"] },
+        { "kind": "lyrics", "lines": ["That You hear me", "when I call"] }
+      ] },
+      { "id": "verse-2-en", "label": "Verse 2 — English", "slides": [
+        { "kind": "lyrics", "lines": ["Is it true that You are", "thinking of me"] },
+        { "kind": "lyrics", "lines": ["How You love me", "It’s amazing"] }
+      ] },
+      { "id": "chorus-en", "label": "Chorus — English", "slides": [
+        { "kind": "lyrics", "lines": ["I am a friend of God", "I am a friend of God"] },
+        { "kind": "lyrics", "lines": ["I am a friend of God,", "You call me friend"] }
+      ] },
+      { "id": "bridge-en", "label": "Bridge — English", "slides": [
+        { "kind": "lyrics", "lines": ["God Almighty", "Lord of glory"] },
+        { "kind": "lyrics", "lines": ["You have called me friend"] }
       ] },
       { "id": "end", "label": "End", "slides": [{ "kind": "blank", "lines": [] }] }
     ],
     "flow": [
       { "sectionId": "intro", "label": "Intro" },
-      { "sectionId": "verse-1", "label": "Verse 1" },
-      { "sectionId": "verse-2", "label": "Verse 2" },
-      { "sectionId": "chorus", "label": "Chorus", "repeat": 2 },
-      { "sectionId": "bridge", "label": "Bridge", "repeat": 2 },
-      { "sectionId": "chorus", "label": "Chorus", "repeat": 2 },
+      { "sectionId": "verse-1-vi", "label": "Verse 1 — Tiếng Việt" },
+      { "sectionId": "verse-2-vi", "label": "Verse 2 — Tiếng Việt" },
+      { "sectionId": "chorus-vi", "label": "Chorus — Tiếng Việt", "repeat": 2 },
+      { "sectionId": "bridge-vi", "label": "Bridge — Tiếng Việt" },
+      { "sectionId": "verse-1-en", "label": "Verse 1 — English" },
+      { "sectionId": "verse-2-en", "label": "Verse 2 — English" },
+      { "sectionId": "chorus-en", "label": "Chorus — English" },
+      { "sectionId": "bridge-en", "label": "Bridge — English" },
       { "sectionId": "end", "label": "End" }
     ]
   }
