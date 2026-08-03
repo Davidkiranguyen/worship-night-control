@@ -18,7 +18,14 @@ function buildSequence(song) {
   return song.flow.flatMap((step) => {
     const section = song.sections.find((item) => item.id === step.sectionId);
     assert.ok(section, `Missing section ${step.sectionId} in ${song.title}`);
-    return Array.from({ length: step.repeat ?? 1 }, () => section.slides).flat();
+    return Array.from({ length: step.repeat ?? 1 }, (_, occurrenceIndex) =>
+      section.slides.map((slide, slideIndex) => ({
+        ...slide,
+        isClimax:
+          (step.climax?.occurrence ?? 1) === occurrenceIndex + 1 &&
+          step.climax?.slide === slideIndex + 1,
+      })),
+    ).flat();
   });
 }
 
@@ -45,6 +52,21 @@ test("keeps all five songs, exact flows, and projection-safe line counts", async
 
   const sequences = songs.map(buildSequence);
   assert.equal(sequences.reduce((sum, sequence) => sum + sequence.length, 0), 173);
+  assert.deepEqual(
+    sequences.map((sequence) => sequence.filter((frame) => frame.isClimax).length),
+    [1, 1, 1, 1, 1],
+    "Every song must have exactly one climax cue",
+  );
+  assert.deepEqual(
+    sequences.map((sequence) => sequence.find((frame) => frame.isClimax)?.lines),
+    [
+      ["Blessed Trinity!"],
+      ["Và Ngài nói rằng", "con mãi là con của Cha"],
+      ["Dâng Giê-su tất cả mọi điều"],
+      ["Là nhờ vào huyết báu", "Đấng Giê-su"],
+      ["I am a friend of God,", "You call me friend"],
+    ],
+  );
   const holy = songs[0];
   const holyTag = holy.sections.find((section) => section.id === "tag");
   assert.deepEqual(holyTag?.slides[0]?.lines, ["Holy, holy, holy"]);
@@ -94,4 +116,14 @@ test("exports a 173-page Canva-ready presentation artifact", async () => {
 test("ships a bespoke social preview image", async () => {
   const image = await readFile(new URL("../public/og.png", import.meta.url));
   assert.ok(image.length > 100_000);
+});
+
+test("ships the generated climax background and enlarged font control", async () => {
+  const [image, operatorSource] = await Promise.all([
+    readFile(new URL("../public/worship-climax-background.png", import.meta.url)),
+    readFile(new URL("../app/page.tsx", import.meta.url), "utf8"),
+  ]);
+  assert.ok(image.length > 100_000);
+  assert.match(operatorSource, /Math\.min\(1\.4,/);
+  assert.match(operatorSource, /tối đa 140%/);
 });

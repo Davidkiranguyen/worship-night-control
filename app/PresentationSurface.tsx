@@ -16,9 +16,14 @@ export function PresentationSurface({
   fontScale = 1,
   preview = false,
 }: PresentationSurfaceProps) {
-  const style = { "--font-scale": fontScale } as CSSProperties;
   const { slide } = frame;
   const longestPrimaryLine = Math.max(...slide.lines.map((line) => line.length), 0);
+  const fittedFontCqw = Math.min(7.6, 130 / Math.max(longestPrimaryLine, 12));
+  const style = {
+    "--font-scale": fontScale,
+    "--title-font-scale": Math.min(fontScale, 1.16),
+    "--fit-font-cqw": `${fittedFontCqw}cqw`,
+  } as CSSProperties;
   const lyricDensity =
     longestPrimaryLine > 31 ? "lyrics-long" : longestPrimaryLine > 23 ? "lyrics-medium" : "lyrics-short";
 
@@ -26,9 +31,10 @@ export function PresentationSurface({
     <div
       className={`presentation-surface theme-${song.theme} ${preview ? "is-preview" : ""} ${
         blackout ? "is-blackout" : ""
-      }`}
+      } ${frame.isClimax ? "is-climax" : ""}`}
       style={style}
     >
+      {!blackout && frame.isClimax && <div className="climax-backdrop" />}
       <div className="aurora aurora-one" />
       <div className="aurora aurora-two" />
       <div className="ambient-grain" />

@@ -19,6 +19,10 @@ export interface FlowStep {
   sectionId: string;
   label: string;
   repeat?: number;
+  climax?: {
+    occurrence?: number;
+    slide: number;
+  };
 }
 
 export interface WorshipSong {
@@ -42,6 +46,7 @@ export interface SequenceFrame {
   occurrenceTotal: number;
   slideInSection: number;
   slidesInSection: number;
+  isClimax: boolean;
 }
 
 export interface FlowOccurrence {
@@ -76,6 +81,9 @@ export function buildSongSequence(song: WorshipSong): SequenceFrame[] {
           occurrenceTotal: repeat,
           slideInSection,
           slidesInSection: section.slides.length,
+          isClimax:
+            (step.climax?.occurrence ?? 1) === occurrence &&
+            step.climax?.slide === slideInSection + 1,
         });
       });
     }

@@ -194,12 +194,14 @@ export default function OperatorPage() {
             <div className="transport-center">
               <button
                 aria-label="Giảm cỡ chữ"
-                onClick={() => publish({ ...state, fontScale: Math.max(0.86, state.fontScale - 0.07) })}
+                title="Giảm cỡ chữ"
+                onClick={() => publish({ ...state, fontScale: Math.max(0.84, state.fontScale - 0.08) })}
               >A−</button>
               <span>{Math.round(state.fontScale * 100)}%</span>
               <button
                 aria-label="Tăng cỡ chữ"
-                onClick={() => publish({ ...state, fontScale: Math.min(1.12, state.fontScale + 0.07) })}
+                title="Tăng cỡ chữ — tối đa 140%"
+                onClick={() => publish({ ...state, fontScale: Math.min(1.4, state.fontScale + 0.08) })}
               >A+</button>
             </div>
             <button className="transport-button is-next" onClick={next}>Slide tiếp theo →</button>
@@ -240,7 +242,7 @@ export default function OperatorPage() {
             {sequence.map((frame, index) => (
               <button
                 key={`${frame.flowIndex}-${frame.occurrence}-${frame.slideInSection}-${index}`}
-                className={index === safeFrameIndex ? "is-active" : ""}
+                className={`${index === safeFrameIndex ? "is-active" : ""} ${frame.isClimax ? "is-climax" : ""}`}
                 onClick={() => publish({ ...state, frameIndex: index, blackout: false })}
               >
                 <span className="cue-index">{String(index + 1).padStart(2, "0")}</span>
@@ -253,7 +255,9 @@ export default function OperatorPage() {
                     <b>{frame.slide.lines.slice(0, 2).join(" / ")}</b>
                   )}
                 </span>
-                <span className="cue-label">{frame.sectionLabel}</span>
+                <span className="cue-label">
+                  {frame.sectionLabel}{frame.isClimax ? " · Cao trào" : ""}
+                </span>
               </button>
             ))}
           </div>

@@ -15,7 +15,7 @@ export const defaultPresentationState: PresentationState = {
   songId: songs[0].id,
   frameIndex: 0,
   blackout: false,
-  fontScale: 1,
+  fontScale: 1.16,
   updatedAt: 0,
 };
 
@@ -28,7 +28,10 @@ export function parsePresentationState(value: string | null): PresentationState 
       songId: parsed.songId,
       frameIndex: Math.max(0, parsed.frameIndex),
       blackout: Boolean(parsed.blackout),
-      fontScale: typeof parsed.fontScale === "number" ? parsed.fontScale : 1,
+      fontScale:
+        typeof parsed.fontScale === "number"
+          ? Math.min(1.4, Math.max(0.84, parsed.fontScale))
+          : 1.16,
       updatedAt: typeof parsed.updatedAt === "number" ? parsed.updatedAt : 0,
     };
   } catch {

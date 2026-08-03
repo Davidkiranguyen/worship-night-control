@@ -48,7 +48,7 @@
       { "sectionId": "intro", "label": "Intro", "repeat": 2 },
       { "sectionId": "verse-1", "label": "Verse I" },
       { "sectionId": "verse-2", "label": "Verse II" },
-      { "sectionId": "verse-3", "label": "Verse III" },
+      { "sectionId": "verse-3", "label": "Verse III", "climax": { "slide": 5 } },
       { "sectionId": "instrumental", "label": "Instrumental" },
       { "sectionId": "bridge-1", "label": "Bridge 1" },
       { "sectionId": "bridge-2", "label": "Bridge 2" },
@@ -107,7 +107,7 @@
       { "sectionId": "instrumental", "label": "Instrumental", "repeat": 2 },
       { "sectionId": "pre-chorus", "label": "Pre-Chorus" },
       { "sectionId": "chorus", "label": "Final Chorus" },
-      { "sectionId": "tag", "label": "Tag" },
+      { "sectionId": "tag", "label": "Tag", "climax": { "slide": 1 } },
       { "sectionId": "outro", "label": "Outro" }
     ]
   },
@@ -161,7 +161,7 @@
       { "sectionId": "chorus", "label": "Chorus" },
       { "sectionId": "instrumental", "label": "Instrumental", "repeat": 2 },
       { "sectionId": "bridge", "label": "Bridge", "repeat": 3 },
-      { "sectionId": "chorus", "label": "Chorus", "repeat": 2 },
+      { "sectionId": "chorus", "label": "Chorus", "repeat": 2, "climax": { "occurrence": 2, "slide": 4 } },
       { "sectionId": "end", "label": "End" }
     ]
   },
@@ -215,7 +215,7 @@
       { "sectionId": "interlude", "label": "Interlude" },
       { "sectionId": "verse-3", "label": "Verse 3" },
       { "sectionId": "chorus", "label": "Final Chorus", "repeat": 2 },
-      { "sectionId": "tag", "label": "Tag" },
+      { "sectionId": "tag", "label": "Tag", "climax": { "slide": 1 } },
       { "sectionId": "end", "label": "End" }
     ]
   },
@@ -273,7 +273,7 @@
       { "sectionId": "bridge-vi", "label": "Bridge — Tiếng Việt" },
       { "sectionId": "verse-1-en", "label": "Verse 1 — English" },
       { "sectionId": "verse-2-en", "label": "Verse 2 — English" },
-      { "sectionId": "chorus-en", "label": "Chorus — English" },
+      { "sectionId": "chorus-en", "label": "Chorus — English", "climax": { "slide": 2 } },
       { "sectionId": "bridge-en", "label": "Bridge — English" },
       { "sectionId": "end", "label": "End" }
     ]
