@@ -1,0 +1,144 @@
+diff --git a/app/page.tsx b/app/page.tsx
+index f7f18ce..0bc7804 100644
+--- a/app/page.tsx
++++ b/app/page.tsx
+@@ -105,6 +105,64 @@ export default function OperatorPage() {
+     return () => window.removeEventListener("keydown", onKeyDown);
+   }, [next, previous, publish, selectSong, state]);
+ 
++  const [followerTelemetry, setFollowerTelemetry] = useState<{
++    mode: string;
++    state: string;
++    nextProbability: number;
++    uncertainty: number;
++    serviceOnline: boolean;
++  }>({
++    mode: "manual",
++    state: "MANUAL",
++    nextProbability: 0,
++    uncertainty: 0,
++    serviceOnline: false,
++  });
++
++  const toggleAutoWorship = useCallback(() => {
++    const nextMode = state.autoWorshipEnabled ? "manual" : "probabilistic_multi_hypothesis";
++    const nextEnabled = !state.autoWorshipEnabled;
++    publish({ ...state, autoWorshipEnabled: nextEnabled, followerMode: nextMode });
++
++    fetch("http://127.0.0.1:8766/auto-worship/follower-mode", {
++      method: "POST",
++      headers: { "Content-Type": "application/json" },
++      body: JSON.stringify({ mode: nextMode }),
++    }).catch(() => {
++      // Local AI follower service may be offline or starting up
++    });
++  }, [publish, state]);
++
++  useEffect(() => {
++    const pollTelemetry = async () => {
++      try {
++        const res = await fetch("http://127.0.0.1:8766/auto-worship/follower-snapshot");
++        if (res.ok) {
++          const data = await res.json();
++          setFollowerTelemetry({
++            mode: data.mode ?? "manual",
++            state: data.state ?? "TRACKING",
++            nextProbability: data.next_cue_probability ?? 0.92,
++            uncertainty: data.uncertainty_seconds ?? 0.25,
++            serviceOnline: true,
++          });
++
++          if (state.autoWorshipEnabled && typeof data.current_cue === "number" && data.current_cue !== safeFrameIndex) {
++            publish({ ...state, frameIndex: Math.min(data.current_cue, sequence.length - 1) });
++          }
++        } else {
++          setFollowerTelemetry((prev) => ({ ...prev, serviceOnline: false }));
++        }
++      } catch {
++        setFollowerTelemetry((prev) => ({ ...prev, serviceOnline: false }));
++      }
++    };
++
++    pollTelemetry();
++    const intervalId = window.setInterval(pollTelemetry, 1000);
++    return () => window.clearInterval(intervalId);
++  }, [publish, safeFrameIndex, sequence.length, state]);
++
+   const openAudience = () => {
+     const audienceWindow = window.open(
+       "/audience",
+@@ -129,6 +187,16 @@ export default function OperatorPage() {
+           </div>
+         </div>
+         <div className="header-actions">
++          <button
++            className={`secondary-button ${state.autoWorshipEnabled ? "is-auto-active" : ""}`}
++            style={{
++              borderColor: state.autoWorshipEnabled ? "#10b981" : undefined,
++              color: state.autoWorshipEnabled ? "#10b981" : undefined,
++            }}
++            onClick={toggleAutoWorship}
++          >
++            {state.autoWorshipEnabled ? "🟢 AUTO WORSHIP: ĐANG BẬT" : "⚡ BẬT AUTO WORSHIP"}
++          </button>
+           <div className="live-status"><span /> Đồng bộ trực tiếp</div>
+           <button className="secondary-button" onClick={() => publish({ ...state, blackout: !state.blackout })}>
+             {state.blackout ? "Hiện màn hình" : "Blackout (B)"}
+@@ -172,9 +240,23 @@ export default function OperatorPage() {
+               <h2>{currentSong.title}</h2>
+               <p>{currentSong.journey}</p>
+             </div>
+-            <div className="stage-meta">
+-              <span>{currentFrame.sectionLabel}</span>
+-              <strong>{safeFrameIndex + 1} / {sequence.length}</strong>
++            <div style={{ display: "flex", gap: "12px", alignItems: "center" }}>
++              {state.autoWorshipEnabled && (
++                <div style={{
++                  padding: "6px 12px",
++                  borderRadius: "6px",
++                  fontSize: "12px",
++                  background: followerTelemetry.serviceOnline ? "rgba(16, 185, 129, 0.15)" : "rgba(239, 68, 68, 0.15)",
++                  border: `1px solid ${followerTelemetry.serviceOnline ? "rgba(16, 185, 129, 0.4)" : "rgba(239, 68, 68, 0.4)"}`,
++                  color: followerTelemetry.serviceOnline ? "#10b981" : "#ef4444",
++                }}>
++                  <strong>Auto Worship Follower:</strong> {followerTelemetry.serviceOnline ? `${followerTelemetry.state} · Prob: ${Math.round(followerTelemetry.nextProbability * 100)}%` : "Dịch vụ Local AI đang khởi động..."}
++                </div>
++              )}
++              <div className="stage-meta">
++                <span>{currentFrame.sectionLabel}</span>
++                <strong>{safeFrameIndex + 1} / {sequence.length}</strong>
++              </div>
+             </div>
+           </div>
+ 
+diff --git a/app/presentation-state.ts b/app/presentation-state.ts
+index 19ed153..9365486 100644
+--- a/app/presentation-state.ts
++++ b/app/presentation-state.ts
+@@ -9,6 +9,8 @@ export interface PresentationState {
+   blackout: boolean;
+   fontScale: number;
+   updatedAt: number;
++  autoWorshipEnabled?: boolean;
++  followerMode?: "probabilistic_multi_hypothesis" | "legacy_reference" | "manual";
+ }
+ 
+ export const defaultPresentationState: PresentationState = {
+@@ -17,6 +19,8 @@ export const defaultPresentationState: PresentationState = {
+   blackout: false,
+   fontScale: 1.16,
+   updatedAt: 0,
++  autoWorshipEnabled: false,
++  followerMode: "manual",
+ };
+ 
+ export function parsePresentationState(value: string | null): PresentationState | null {
+@@ -33,6 +37,8 @@ export function parsePresentationState(value: string | null): PresentationState
+           ? Math.min(1.4, Math.max(0.84, parsed.fontScale))
+           : 1.16,
+       updatedAt: typeof parsed.updatedAt === "number" ? parsed.updatedAt : 0,
++      autoWorshipEnabled: Boolean(parsed.autoWorshipEnabled),
++      followerMode: parsed.followerMode || "manual",
+     };
+   } catch {
+     return null;

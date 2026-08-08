@@ -43,3 +43,23 @@ next-env.d.ts
 /.tmp/
 /exports/
 /assets/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# TypeScript cache
+*.tsbuildinfo
+
+# macOS
+.DS_Store
+
+# Python cache
+__pycache__/
+*.pyc
+
+# TypeScript cache
+*.tsbuildinfo
+
+# macOS
+.DS_Store
